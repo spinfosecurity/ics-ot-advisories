@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T01:18:10Z",
+  "generated_at": "2026-12-01T04:17:47Z",
   "source": {
     "name": "CISA CSAF OT feed (TLP:WHITE)",
     "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/cisa-csaf-ot-feed-tlp-white.json",
@@ -7,6 +7,48 @@
   },
   "count": 120,
   "advisories": [
+    {
+      "id": "ICSA-26-328-03",
+      "title": "Danfoss AK-SM 8xxA Series",
+      "published": "2026-11-24T06:00:00.000000Z",
+      "updated": "2026-11-24T06:00:00.000000Z",
+      "kind": "advisory",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "vendors": [
+        "Danfoss"
+      ],
+      "products": [
+        "AK-SM8xxA"
+      ],
+      "cves": [
+        "CVE-2026-129713"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-03.json",
+      "summary": "Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges."
+    },
+    {
+      "id": "ICSA-26-328-01",
+      "title": "AutomationDirect C-More EA9 Programming Software",
+      "published": "2026-11-24T06:00:00.000000Z",
+      "updated": "2026-11-24T06:00:00.000000Z",
+      "kind": "advisory",
+      "severity": "HIGH",
+      "cvss": 7.8,
+      "vendors": [
+        "AutomationDirect"
+      ],
+      "products": [
+        "C-More EA9 Programming Software"
+      ],
+      "cves": [
+        "CVE-2026-127280"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-01.json",
+      "summary": "Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file."
+    },
     {
       "id": "ICSA-26-323-03",
       "title": "libumqtt",
@@ -99,6 +141,27 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
       "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-321-01.json",
       "summary": "Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications."
+    },
+    {
+      "id": "ICSA-26-328-02",
+      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
+      "published": "2026-11-10T08:00:00.000000Z",
+      "updated": "2026-11-24T07:00:00.000000Z",
+      "kind": "advisory",
+      "severity": "MEDIUM",
+      "cvss": 5.3,
+      "vendors": [
+        "Schneider Electric"
+      ],
+      "products": [
+        "EcoStruxure Power Build Rapsody software"
+      ],
+      "cves": [
+        "CVE-2026-119055"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-328-02.json",
+      "summary": "We strongly recommend the following industry cybersecurity best practices. * Locate control and safety system networks and remote devices behind firewalls and isolate them from the business network. * Install physical controls so no unauthorized personnel can access your indus\u2026"
     },
     {
       "id": "ICSA-26-321-11",
@@ -658,6 +721,30 @@
       "summary": "Successful exploitation of these vulnerabilities could crash the Windows kernel."
     },
     {
+      "id": "ICSA-26-288-02",
+      "title": "Guangzhou Juan IoT Technology EseeCloud",
+      "published": "2026-10-15T06:00:00.000000Z",
+      "updated": "2026-11-30T16:56:41.125647Z",
+      "kind": "advisory",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "vendors": [
+        "Guangzhou Juan IoT Technology Co., Ltd."
+      ],
+      "products": [
+        "EseeCloud App",
+        "EseeCloud Firmware"
+      ],
+      "cves": [
+        "CVE-2026-107617",
+        "CVE-2026-97858",
+        "CVE-2026-105664"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-288-02.json",
+      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras."
+    },
+    {
       "id": "ICSMA-26-288-02",
       "title": "J4Care dcm4che",
       "published": "2026-10-15T06:00:00.000000Z",
@@ -703,30 +790,6 @@
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-01",
       "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-288-01.json",
       "summary": "Successful exploitation of this vulnerability could allow an attacker to read arbitrary files on the Torrent Server."
-    },
-    {
-      "id": "ICSA-26-288-02",
-      "title": "Guangzhou Juan IoT Technology EseeCloud",
-      "published": "2026-10-15T06:00:00.000000Z",
-      "updated": "2026-10-15T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "vendors": [
-        "Guangzhou Juan IoT Technology Co., Ltd."
-      ],
-      "products": [
-        "EseeCloud App",
-        "EseeCloud Firmware"
-      ],
-      "cves": [
-        "CVE-2026-107617",
-        "CVE-2026-97858",
-        "CVE-2026-105664"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-288-02.json",
-      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras."
     },
     {
       "id": "ICSA-26-288-01",
@@ -2876,74 +2939,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-05",
       "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-239-05.json",
       "summary": "Successful exploitation of these vulnerabilities could allow an attacker to fully compromise the device."
-    },
-    {
-      "id": "ICSA-26-239-04",
-      "title": "Applied Systems Engineering ASE2000 V2 Communications Test Set",
-      "published": "2026-08-27T06:00:00.000000Z",
-      "updated": "2026-08-27T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "vendors": [
-        "Applied Systems Engineering"
-      ],
-      "products": [
-        "ASE2000"
-      ],
-      "cves": [
-        "CVE-2018-1285",
-        "CVE-2026-18717"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-04",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-239-04.json",
-      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to read or write arbitrary local files, cause the application to issue outbound network requests, or intercept the connection to impersonate the trusted peer, complete the TLS handshake, and read or modif\u2026"
-    },
-    {
-      "id": "ICSA-26-239-03",
-      "title": "Rockwell Automation OTTO Fleet Manager",
-      "published": "2026-08-27T06:00:00.000000Z",
-      "updated": "2026-08-27T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "MEDIUM",
-      "cvss": 6.8,
-      "vendors": [
-        "Rockwell Automation"
-      ],
-      "products": [
-        "OTTO Fleet Manager"
-      ],
-      "cves": [
-        "CVE-2026-75112"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-03",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-239-03.json",
-      "summary": "Successful exploitation of this vulnerability could reduce the computational cost required for an attacker to perform offline brute-force attacks against stored password hashes."
-    },
-    {
-      "id": "ICSA-26-239-02",
-      "title": "All-Line Equipment Company Fuel-Boss",
-      "published": "2026-08-27T06:00:00.000000Z",
-      "updated": "2026-08-27T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "HIGH",
-      "cvss": 8.7,
-      "vendors": [
-        "All-Line Equipment Company"
-      ],
-      "products": [
-        "Fuel-Boss V1 Standard",
-        "Fuel-Boss V1 Portal",
-        "Fuel-Boss V1 Master/Slave",
-        "Fuel-Boss V1 Backflush Systems"
-      ],
-      "cves": [
-        "CVE-2018-19518",
-        "CVE-2019-11043"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-02",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-239-02.json",
-      "summary": "Successful exploitation of these vulnerabilities could allow attackers to execute arbitrary commands or code remotely on affected systems."
     }
   ]
 }

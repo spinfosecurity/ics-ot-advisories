@@ -5,8 +5,24 @@
     <link>https://spinfosecurity.github.io/ics-ot-advisories/</link>
     <description>Aggregated CISA ICS/OT security advisories for industrial control equipment maintainers.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Nov 2026 01:18:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 04:17:47 +0000</lastBuildDate>
     <atom:link href="https://spinfosecurity.github.io/ics-ot-advisories/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Danfoss AK-SM 8xxA Series</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03</link>
+      <guid isPermaLink="false">ICSA-26-328-03</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>advisory</category>
+      <description>CISA ICSA-26-328-03 · Severity: CRITICAL · Vendor: Danfoss · CVSS: 9.8 · Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges.</description>
+    </item>
+    <item>
+      <title>AutomationDirect C-More EA9 Programming Software</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01</link>
+      <guid isPermaLink="false">ICSA-26-328-01</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <category>advisory</category>
+      <description>CISA ICSA-26-328-01 · Severity: HIGH · Vendor: AutomationDirect · CVSS: 7.8 · Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file.</description>
+    </item>
     <item>
       <title>libumqtt</title>
       <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03</link>
@@ -38,6 +54,14 @@
       <pubDate>Tue, 17 Nov 2026 06:00:00 +0000</pubDate>
       <category>advisory</category>
       <description>CISA ICSA-26-321-01 · Severity: HIGH · Vendor: Dorsett Controls · CVSS: 8.1 · Successful exploitation of these vulnerabilities could allow an attacker to retrieve sensitive system information, access application data without authorization, recover stored credentials, or intercept and manipulate network communications.</description>
+    </item>
+    <item>
+      <title>Schneider Electric EcoStruxure Power Build Rapsody software</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02</link>
+      <guid isPermaLink="false">ICSA-26-328-02</guid>
+      <pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+      <category>advisory</category>
+      <description>CISA ICSA-26-328-02 · Severity: MEDIUM · Vendor: Schneider Electric · CVSS: 5.3 · We strongly recommend the following industry cybersecurity best practices. * Locate control and safety system networks and remote devices behind firewalls and isolate them from the business network. * Install physical controls so no unauthorized personnel can access your indus…</description>
     </item>
     <item>
       <title>Siemens meta-iot2050</title>
@@ -224,6 +248,14 @@
       <description>CISA ICSA-26-293-01 · Severity: HIGH · Vendor: HMS Networks · CVSS: 7.1 · Successful exploitation of these vulnerabilities could crash the Windows kernel.</description>
     </item>
     <item>
+      <title>Guangzhou Juan IoT Technology EseeCloud</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02</link>
+      <guid isPermaLink="false">ICSA-26-288-02</guid>
+      <pubDate>Thu, 15 Oct 2026 06:00:00 +0000</pubDate>
+      <category>advisory</category>
+      <description>CISA ICSA-26-288-02 · Severity: CRITICAL · Vendor: Guangzhou Juan IoT Technology Co., Ltd. · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras.</description>
+    </item>
+    <item>
       <title>J4Care dcm4che</title>
       <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-288-02</link>
       <guid isPermaLink="false">ICSMA-26-288-02</guid>
@@ -238,14 +270,6 @@
       <pubDate>Thu, 15 Oct 2026 06:00:00 +0000</pubDate>
       <category>medical</category>
       <description>CISA ICSMA-26-288-01 · Severity: MEDIUM · Vendor: Thermo Fisher · CVSS: 6.5 · Successful exploitation of this vulnerability could allow an attacker to read arbitrary files on the Torrent Server.</description>
-    </item>
-    <item>
-      <title>Guangzhou Juan IoT Technology EseeCloud</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-288-02</link>
-      <guid isPermaLink="false">ICSA-26-288-02</guid>
-      <pubDate>Thu, 15 Oct 2026 06:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-288-02 · Severity: CRITICAL · Vendor: Guangzhou Juan IoT Technology Co., Ltd. · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to gain control over affected IP cameras.</description>
     </item>
     <item>
       <title>Eclipse Foundation Eclipse Milo</title>
@@ -942,30 +966,6 @@
       <pubDate>Thu, 27 Aug 2026 06:00:00 +0000</pubDate>
       <category>advisory</category>
       <description>CISA ICSA-26-239-05 · Severity: CRITICAL · Vendor: Ebyte · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to fully compromise the device.</description>
-    </item>
-    <item>
-      <title>Applied Systems Engineering ASE2000 V2 Communications Test Set</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-04</link>
-      <guid isPermaLink="false">ICSA-26-239-04</guid>
-      <pubDate>Thu, 27 Aug 2026 06:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-239-04 · Severity: CRITICAL · Vendor: Applied Systems Engineering · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to read or write arbitrary local files, cause the application to issue outbound network requests, or intercept the connection to impersonate the trusted peer, complete the TLS handshake, and read or modif…</description>
-    </item>
-    <item>
-      <title>Rockwell Automation OTTO Fleet Manager</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-03</link>
-      <guid isPermaLink="false">ICSA-26-239-03</guid>
-      <pubDate>Thu, 27 Aug 2026 06:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-239-03 · Severity: MEDIUM · Vendor: Rockwell Automation · CVSS: 6.8 · Successful exploitation of this vulnerability could reduce the computational cost required for an attacker to perform offline brute-force attacks against stored password hashes.</description>
-    </item>
-    <item>
-      <title>All-Line Equipment Company Fuel-Boss</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-02</link>
-      <guid isPermaLink="false">ICSA-26-239-02</guid>
-      <pubDate>Thu, 27 Aug 2026 06:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-239-02 · Severity: HIGH · Vendor: All-Line Equipment Company · CVSS: 8.7 · Successful exploitation of these vulnerabilities could allow attackers to execute arbitrary commands or code remotely on affected systems.</description>
     </item>
   </channel>
 </rss>

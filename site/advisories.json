@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:17:47Z",
+  "generated_at": "2026-12-08T03:14:18Z",
   "source": {
     "name": "CISA CSAF OT feed (TLP:WHITE)",
     "url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/cisa-csaf-ot-feed-tlp-white.json",
@@ -7,6 +7,84 @@
   },
   "count": 120,
   "advisories": [
+    {
+      "id": "ICSMA-26-335-02",
+      "title": "OFFIS DCMTK (DICOM Toolkit)",
+      "published": "2026-12-01T06:00:00.000000Z",
+      "updated": "2026-12-01T06:00:00.000000Z",
+      "kind": "medical",
+      "severity": "CRITICAL",
+      "cvss": 9.1,
+      "vendors": [
+        "OFFIS DCMTK"
+      ],
+      "products": [
+        "Toolkit"
+      ],
+      "cves": [
+        "CVE-2026-125130",
+        "CVE-2026-126500"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-02.json",
+      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product."
+    },
+    {
+      "id": "ICSMA-26-335-01",
+      "title": "Nextgen Healthcare Mirth Connect",
+      "published": "2026-12-01T06:00:00.000000Z",
+      "updated": "2026-12-01T06:00:00.000000Z",
+      "kind": "medical",
+      "severity": "CRITICAL",
+      "cvss": 9.8,
+      "vendors": [
+        "Innovar Healthcare",
+        "Nextgen Healthcare",
+        "Open Integration Engine"
+      ],
+      "products": [
+        "BridgeLink",
+        "Mirth Connect",
+        "Open Integration Engine"
+      ],
+      "cves": [
+        "CVE-2026-128050",
+        "CVE-2026-128061",
+        "CVE-2026-128062"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsma-26-335-01.json",
+      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack."
+    },
+    {
+      "id": "ICSA-26-335-01",
+      "title": "WAGO OS Linux",
+      "published": "2026-12-01T06:00:00.000000Z",
+      "updated": "2026-12-01T06:00:00.000000Z",
+      "kind": "advisory",
+      "severity": "HIGH",
+      "cvss": 8.8,
+      "vendors": [
+        "WAGO"
+      ],
+      "products": [
+        "custom wago_os_linux <4.10.0 (70) installed on CC100",
+        "custom wago_os_linux <4.10.0 (70) installed on Edge Controller",
+        "custom wago_os_linux <4.10.0 (70) installed on PFC100 G2",
+        "custom wago_os_linux <4.10.0 (70) installed on PFC200 G2",
+        "custom wago_os_linux <4.10.0 (70) installed on TP600",
+        "custom wago_os_linux <4.10.0 (70) installed on WP400",
+        "wago_os_linux <4.10.0 (FW32) installed on CC100",
+        "wago_os_linux <4.10.0 (FW32) installed on Edge Controller"
+      ],
+      "cves": [
+        "CVE-2026-80466",
+        "CVE-2026-88850"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-335-01.json",
+      "summary": "Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings."
+    },
     {
       "id": "ICSA-26-328-03",
       "title": "Danfoss AK-SM 8xxA Series",
@@ -2855,90 +2933,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-244-01",
       "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-244-01.json",
       "summary": "Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition on the affected product."
-    },
-    {
-      "id": "ICSA-26-293-05",
-      "title": "Hitachi Energy RTU500 Product",
-      "published": "2026-09-01T00:00:00.000000Z",
-      "updated": "2026-10-20T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "HIGH",
-      "cvss": 8.8,
-      "vendors": [
-        "Hitachi Energy"
-      ],
-      "products": [
-        "RTU500 series CMU Firmware"
-      ],
-      "cves": [
-        "CVE-2026-17539",
-        "CVE-2026-28388",
-        "CVE-2026-6732",
-        "CVE-2026-6653",
-        "CVE-2026-6276",
-        "CVE-2026-9079",
-        "CVE-2026-11856",
-        "CVE-2026-8927",
-        "CVE-2026-8932"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-05",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-293-05.json",
-      "summary": "Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for infor\u2026"
-    },
-    {
-      "id": "ICSA-26-293-04",
-      "title": "Hitachi Energy MicroSCADA X SYS600 Product",
-      "published": "2026-09-01T00:00:00.000000Z",
-      "updated": "2026-10-20T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "HIGH",
-      "cvss": 7.8,
-      "vendors": [
-        "Hitachi Energy"
-      ],
-      "products": [
-        "MicroSCADA X SYS600"
-      ],
-      "cves": [
-        "CVE-2026-9852",
-        "CVE-2026-9853",
-        "CVE-2026-9854"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-04",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-293-04.json",
-      "summary": "Hitachi Energy is aware of multiple vulnerabilities that affect MicroSCADA X SYS600 product versions listed in this document. These vulnerabilities can be exploited to carry out various attacks on the product. Please refer to the Recommended Immediate Actions for information a\u2026"
-    },
-    {
-      "id": "ICSA-26-239-05",
-      "title": "Ebyte NA111-M",
-      "published": "2026-08-27T06:00:00.000000Z",
-      "updated": "2026-08-27T06:00:00.000000Z",
-      "kind": "advisory",
-      "severity": "CRITICAL",
-      "cvss": 9.8,
-      "vendors": [
-        "Ebyte"
-      ],
-      "products": [
-        "NA111-M Firmware"
-      ],
-      "cves": [
-        "CVE-2026-73125",
-        "CVE-2026-76179",
-        "CVE-2026-75814",
-        "CVE-2026-76940",
-        "CVE-2026-77966",
-        "CVE-2026-73809",
-        "CVE-2026-71187",
-        "CVE-2026-75548",
-        "CVE-2026-69658",
-        "CVE-2026-76133",
-        "CVE-2026-73819",
-        "CVE-2026-77975"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-05",
-      "csaf_url": "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2026/icsa-26-239-05.json",
-      "summary": "Successful exploitation of these vulnerabilities could allow an attacker to fully compromise the device."
     }
   ]
 }

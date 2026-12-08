@@ -5,8 +5,32 @@
     <link>https://spinfosecurity.github.io/ics-ot-advisories/</link>
     <description>Aggregated CISA ICS/OT security advisories for industrial control equipment maintainers.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:17:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:14:18 +0000</lastBuildDate>
     <atom:link href="https://spinfosecurity.github.io/ics-ot-advisories/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OFFIS DCMTK (DICOM Toolkit)</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02</link>
+      <guid isPermaLink="false">ICSMA-26-335-02</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+      <category>medical</category>
+      <description>CISA ICSMA-26-335-02 · Severity: CRITICAL · Vendor: OFFIS DCMTK · CVSS: 9.1 · Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.</description>
+    </item>
+    <item>
+      <title>Nextgen Healthcare Mirth Connect</title>
+      <link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01</link>
+      <guid isPermaLink="false">ICSMA-26-335-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+      <category>medical</category>
+      <description>CISA ICSMA-26-335-01 · Severity: CRITICAL · Vendor: Innovar Healthcare, Nextgen Healthcare, Open Integration Engine · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.</description>
+    </item>
+    <item>
+      <title>WAGO OS Linux</title>
+      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01</link>
+      <guid isPermaLink="false">ICSA-26-335-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+      <category>advisory</category>
+      <description>CISA ICSA-26-335-01 · Severity: HIGH · Vendor: WAGO · CVSS: 8.8 · Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.</description>
+    </item>
     <item>
       <title>Danfoss AK-SM 8xxA Series</title>
       <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03</link>
@@ -942,30 +966,6 @@
       <pubDate>Tue, 01 Sep 2026 06:00:00 +0000</pubDate>
       <category>advisory</category>
       <description>CISA ICSA-26-244-01 · Severity: HIGH · Vendor: Rockwell Automation · CVSS: 8.6 · Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition on the affected product.</description>
-    </item>
-    <item>
-      <title>Hitachi Energy RTU500 Product</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-05</link>
-      <guid isPermaLink="false">ICSA-26-293-05</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-293-05 · Severity: HIGH · Vendor: Hitachi Energy · CVSS: 8.8 · Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for infor…</description>
-    </item>
-    <item>
-      <title>Hitachi Energy MicroSCADA X SYS600 Product</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-293-04</link>
-      <guid isPermaLink="false">ICSA-26-293-04</guid>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-293-04 · Severity: HIGH · Vendor: Hitachi Energy · CVSS: 7.8 · Hitachi Energy is aware of multiple vulnerabilities that affect MicroSCADA X SYS600 product versions listed in this document. These vulnerabilities can be exploited to carry out various attacks on the product. Please refer to the Recommended Immediate Actions for information a…</description>
-    </item>
-    <item>
-      <title>Ebyte NA111-M</title>
-      <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-239-05</link>
-      <guid isPermaLink="false">ICSA-26-239-05</guid>
-      <pubDate>Thu, 27 Aug 2026 06:00:00 +0000</pubDate>
-      <category>advisory</category>
-      <description>CISA ICSA-26-239-05 · Severity: CRITICAL · Vendor: Ebyte · CVSS: 9.8 · Successful exploitation of these vulnerabilities could allow an attacker to fully compromise the device.</description>
     </item>
   </channel>
 </rss>
